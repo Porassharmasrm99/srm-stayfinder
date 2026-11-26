@@ -182,10 +182,10 @@ export function InquiryForm({ propertyId, summary, onClose, autoFocus = false }:
 
         {/* Honeypot: hidden from people, tempting for bots */}
         <div className="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
-          <label htmlFor={`company-${propertyId}`}>Company</label>
+          <label htmlFor={`hpx-${propertyId}`}>Leave this empty</label>
           <input
-            id={`company-${propertyId}`}
-            name="company"
+            id={`hpx-${propertyId}`}
+            name="hpx_field"
             type="text"
             tabIndex={-1}
             autoComplete="off"
