@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-white text-navy-950 antialiased;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-navy-500 ring-offset-2;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply btn bg-navy-900 text-white hover:bg-navy-800;
+  }
+  .btn-secondary {
+    @apply btn border border-navy-200 bg-white text-navy-900 hover:bg-navy-50;
+  }
+  .btn-whatsapp {
+    @apply btn bg-whatsapp text-white hover:bg-whatsapp-dark;
+  }
+  .card {
+    @apply rounded-2xl border border-navy-100 bg-white shadow-card;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full bg-navy-50 px-2.5 py-1 text-xs font-medium text-navy-700;
+  }
+  .section {
+    @apply py-12 sm:py-16;
+  }
+  .section-title {
+    @apply text-2xl font-bold tracking-tight text-navy-950 sm:text-3xl;
+  }
+  .input {
+    @apply block w-full rounded-xl border border-navy-200 bg-white px-4 py-3 text-base text-navy-950 placeholder:text-navy-300 focus:border-navy-500 focus:outline-none focus:ring-2 focus:ring-navy-200;
+  }
+  .input-error {
+    @apply border-red-500 focus:border-red-600 focus:ring-red-100;
+  }
+  .prose-simple h2 {
+    @apply mt-8 text-xl font-semibold text-navy-950;
+  }
+  .prose-simple p,
+  .prose-simple li {
+    @apply mt-3 leading-7 text-navy-800;
+  }
+  .prose-simple ul {
+    @apply mt-3 list-disc pl-6;
+  }
+}
+
+/* Native <dialog> backdrop */
+dialog::backdrop {
+  background: rgb(8 21 42 / 0.6);
+}

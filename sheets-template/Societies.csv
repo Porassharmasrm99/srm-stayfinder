@@ -1,0 +1,6 @@
+SocietyName,Slug,Description,Location,Amenities,MapURL,ImageURL,Active,SortOrder
+Abode Valley,abode-valley,[DEMO DATA – not a real listing] Replace with a short description of Abode Valley.,"Potheri, Chennai","Lift, Power backup, 24x7 security, Covered parking, Children's play area",,,Yes,1
+Estancia,estancia,[DEMO DATA – not a real listing] Replace with a short description of Estancia.,"Near SRM, Chennai","Lift, Power backup, Swimming pool, Clubhouse",,,Yes,2
+VGN Southern Avenue,vgn-southern-avenue,[DEMO DATA – not a real listing] Replace with a short description of VGN Southern Avenue.,"Potheri, Chennai","Lift, Security, Parking",,,Yes,3
+Aishwarya,aishwarya,[DEMO DATA – not a real listing] Replace with a short description of Aishwarya.,"Potheri, Chennai","Security, Parking",,,Yes,4
+Travancore,travancore,[DEMO DATA – not a real listing] Replace with a short description of Travancore.,"Potheri, Chennai","Lift, Garden, Security",,,Yes,5

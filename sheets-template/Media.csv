@@ -1,0 +1,5 @@
+PropertyID,MediaType,URL,Caption,SortOrder
+AV102,Image,https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/SRM-StayFinder/Abode-Valley/AV102/01-living-room.jpg,Living room,1
+AV102,Image,https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/SRM-StayFinder/Abode-Valley/AV102/02-bedroom.jpg,Master bedroom,2
+AV102,Image,https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/SRM-StayFinder/Abode-Valley/AV102/03-kitchen.jpg,Kitchen,3
+AV102,Video,https://res.cloudinary.com/YOUR_CLOUD_NAME/video/upload/SRM-StayFinder/Abode-Valley/AV102/walkthrough.mp4,Walkthrough,1
